@@ -1,5 +1,7 @@
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+
 export const api = async (path, method = "GET", body) => {
-  const res = await fetch(`http://localhost:5000/api${path}`, {
+  const res = await fetch(`${BASE_URL}${path}`, {
     method,
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${localStorage.getItem("token")}` },
     body: body && JSON.stringify(body),
