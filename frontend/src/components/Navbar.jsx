@@ -1,4 +1,4 @@
-import { Calendar, LogOut, Menu, X } from "lucide-react";
+import { LogOut, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 
@@ -20,7 +20,7 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 border-b border-[#D8BC83]/20 bg-[#111C32] text-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
         <Link to="/" className="flex items-center gap-2 text-xl font-semibold tracking-wide text-[#D8BC83]" style={{ fontFamily: "Playfair Display, serif" }}>
-          <Calendar size={22} /> EventBookiy
+          <img src="/logo.png" alt="EventBookiy" className="h-7 w-auto" /> EventBookiy
         </Link>
         <div className="hidden items-center gap-7 text-base font-medium md:flex">
           <Link to="/" className={cls("/")}>Home</Link>

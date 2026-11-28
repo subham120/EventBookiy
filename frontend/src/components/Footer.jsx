@@ -1,4 +1,4 @@
-import { Calendar, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-8 sm:grid-cols-3">
           <div>
             <Link to="/" className="flex items-center gap-2 text-lg font-semibold text-[#D8BC83]" style={{ fontFamily: "Playfair Display, serif" }}>
-              <Calendar size={20} /> EventBookiy
+              <img src="/logo.png" alt="EventBookiy" className="h-6 w-auto" /> EventBookiy
             </Link>
             <p className="mt-2 max-w-xs text-sm text-gray-400">Find, book, and host events across India with ease.</p>
           </div>
